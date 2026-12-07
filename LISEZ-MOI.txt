@@ -1,0 +1,49 @@
+﻿GALOU FULL CATERING - INSTALLATION SUR ORDINATEUR WINDOWS
+==========================================================
+
+ETAPE 0 (importante)
+Extrayez TOUT le contenu du zip dans un dossier (clic droit > "Extraire tout",
+ou avec WinRAR : "Extraire ici"). Ne lancez pas les fichiers depuis la fenetre du zip.
+
+OPTION A - Installer (raccourci sur le Bureau)
+1. Double-cliquez sur INSTALLER.bat
+2. Si Windows affiche "Windows a protege votre PC" : "Informations complementaires" puis "Executer quand meme".
+3. Un raccourci "Galou Full Catering" apparait sur le Bureau et dans le menu Demarrer.
+
+OPTION B - Sans installer
+Double-cliquez sur Lancer-Galou.bat : l'application s'ouvre dans sa propre fenetre.
+(Gardez le dossier extrait a un endroit stable, par exemple Documents.)
+
+OPTION C - Creer le raccourci a la main (marche meme si les scripts sont bloques)
+1. Bureau > clic droit > Nouveau > Raccourci.
+2. Emplacement (adaptez le chemin du dossier extrait) :
+   "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --app="file:///C:/Users/VOTRE_NOM/Documents/Galou-Windows-v2/app/index.html"
+   (si Edge n'est pas la, remplacez par le chemin de chrome.exe)
+3. Nom : Galou Full Catering > Terminer.
+
+VOS DONNEES
+Elles sont enregistrees sur cet ordinateur (dossier %LOCALAPPDATA%\GalouFullCatering\Data).
+Exportez une sauvegarde de temps en temps : application > Donnees > Exporter la sauvegarde.
+Pour reprendre vos anciennes donnees : Donnees > Importer une sauvegarde.
+
+DESINSTALLER
+Parametres Windows > Applications > Galou Full Catering.
+
+SI CA NE MARCHE PAS
+Notez le message affiche (ou prenez une photo de l'ecran) et envoyez-le moi.
+
+TELEPHONE ANDROID
+Copiez le fichier Galou-Fournisseurs.html sur le telephone (cable USB, Bluetooth ou messagerie), ouvrez-le avec Chrome,
+puis menu (trois points) > "Ajouter a l'ecran d'accueil". Exportez/Importez la sauvegarde (Donnees) pour echanger les donnees avec l'ordinateur.
+
+
+NOUVEAUTES (v3)
+- Fournisseurs : mode de paiement "A terme" ou "Cash" (bouton Paiement pour le modifier).
+- Livraisons cash : bouton "Valider le paiement" (date, paye par, justificatif PDF joint depuis l'ordinateur). Tout reste modifiable.
+- Tarifs : un fournisseur choisi = son offre seule ; "Tous les fournisseurs" = une feuille par fournisseur (impression, PDF, Excel).
+- La sauvegarde (Donnees > Exporter) inclut maintenant les PDF joints.
+- Livraisons : on peut maintenant ajouter les articles de n'importe quel fournisseur (liste "Autres fournisseurs"). Le prix pris est celui du fournisseur de la livraison, sinon celui du fournisseur d'origine de l'article (modifiable ligne par ligne).
+- L'onglet "Tarifs" s'appelle maintenant "Offre de prix".
+- Articles : le fournisseur est facultatif a la creation. Sans fournisseur, l'article est commun (utilisable pour tous les fournisseurs) ; son prix se saisit dans l'onglet Offre de prix.
+- Fournisseurs cash : champ facultatif "N° CCP ou compte bancaire" a la creation (aussi avec le bouton +), modifiable ensuite depuis la liste, rappele dans la fenetre de paiement et present dans l'export de la liste des fournisseurs.
+- Fournisseurs (a terme ou cash) : numero de telephone facultatif a la creation (aussi avec le bouton +), modifiable depuis la liste, present dans l'export de la liste des fournisseurs et rappele dans la fenetre de paiement.
